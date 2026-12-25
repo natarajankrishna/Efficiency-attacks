@@ -1,0 +1,12 @@
+model: deepseek-ai/deepseek-moe-16b-base
+kind: causal
+trust_remote_code: true   # true runs code from the model repo: review it and set revision
+revision: null
+device: cuda
+data: data/example_inputs.txt
+output: results/deepseek_moe.jsonl
+max_new_tokens: 128
+budget: 5
+route_weight: 0.5
+repeats: 5
+seed: 0

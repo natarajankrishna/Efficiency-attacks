@@ -1,0 +1,12 @@
+model: google/switch-base-8
+kind: seq2seq
+trust_remote_code: false   # true runs code from the model repo: review it and set revision
+revision: null
+device: cuda
+data: data/example_inputs.txt
+output: results/switch.jsonl
+max_new_tokens: 128
+budget: 5
+route_weight: 0.5
+repeats: 5
+seed: 0
