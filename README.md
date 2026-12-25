@@ -87,7 +87,6 @@ notebooks/       original exploratory work
 ## Limitations
 - On one GPU, expert concentration may not affect latency.
 - Character edits change tokenization, so read latency alongside token counts.
-- Task quality (ROUGE, BLEU, accuracy) is not measured, so robustness is not yet evaluated.
 - `switch-base-8` is a span-filling model; fine-tune it before judging task quality.
 
 ## Roadmap
