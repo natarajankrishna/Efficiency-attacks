@@ -58,7 +58,7 @@ Planned baselines: adapted **GradAuto** (dynamic-network energy attack), **DeepW
 ## Goals and results
 
 | Metric (attacked vs. clean) | Measured | 
-|---|---|---|
+|---|---|
 | Median end-to-end latency | 1.6×–2.3× | 
 | Median energy per request | 1.4×–2.2× | 
 | Latency amplification vs. best adapted baseline, each model | 15% higher | 
